@@ -1,0 +1,6 @@
+interface:
+  display_name: "文档分析入库"
+  short_description: "分析链接、文件、图片与正文，归档证据并同步项目知识库"
+  default_prompt: "Use $analyze-and-archive-documents to 分析我提供的文档或链接并入库。"
+policy:
+  allow_implicit_invocation: true
